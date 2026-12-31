@@ -1,0 +1,60 @@
+:root {
+  --bg: #f4f7f8;
+  --card: #ffffff;
+  --ink: #0f2a3d;
+  --muted: #52606d;
+  --teal: #0f766e;
+  --warn: #b45309;
+  --danger: #b91c1c;
+  --border: #d9e2ec;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.app { max-width: 680px; margin: 24px auto; padding: 0 16px 40px; }
+.topbar {
+  background: var(--ink); color: #fff; padding: 16px 18px; border-radius: 12px;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+.topbar h1 { margin: 0; font-size: 1.25rem; }
+.sub { margin: 4px 0 0; font-size: 0.88rem; opacity: 0.85; }
+.controls { display: flex; gap: 8px; align-items: center; }
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px 18px; margin-top: 14px;
+}
+.hidden { display: none; }
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.muted { color: var(--muted); font-size: 0.88rem; }
+.search-row { display: flex; gap: 8px; margin-top: 10px; }
+input {
+  flex: 1; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem;
+}
+.quick-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.chip {
+  border: 1px solid var(--border); background: #f8fafc; color: var(--ink);
+  padding: 6px 10px; border-radius: 999px; cursor: pointer; font-size: 0.84rem;
+}
+.btn { border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; font-weight: 600; }
+.btn-primary { background: var(--teal); color: #fff; }
+.btn-secondary { background: var(--ink); color: #fff; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-ghost { background: rgba(255,255,255,0.14); color: #fff; }
+.badge { padding: 4px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; }
+.badge-ok { background: #d1fae5; color: #065f46; }
+.badge-warn { background: #fef3c7; color: var(--warn); }
+.badge-bad { background: #fee2e2; color: var(--danger); }
+.result-text { line-height: 1.6; margin: 10px 0 14px; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.log-list { list-style: none; padding: 0; margin: 10px 0; }
+.log-list li {
+  padding: 8px 10px; border-bottom: 1px solid var(--border); font-size: 0.9rem;
+}
+.pricing-box {
+  background: #f0fdfa; border: 1px solid #99f6e4; color: #115e59;
+  padding: 10px 12px; border-radius: 8px; font-size: 0.88rem;
+}
