@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanad Aid — MVP 2 Offline-First Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>سند (Sanad Aid) — مخيم أ</h1>
+        <p class="sub">توزيع حليب الأطفال • مسار MVP 2 التجريبي</p>
+      </div>
+      <div class="controls">
+        <button id="toggleNet" class="btn btn-ghost" type="button">وضع الشبكة: متصل</button>
+        <span id="syncBadge" class="badge badge-ok">جاهز</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row-between">
+        <h2>1. البحث السريع أو مسح QR</h2>
+        <span class="muted" id="pendingCount">بانتظار المزامنة: 0</span>
+      </div>
+      <div class="search-row">
+        <input id="queryInput" type="text" placeholder="اكتب اسم المستفيد أو الرقم (مثال: أحمد منصور / QR-104)" />
+        <button id="checkBtn" class="btn btn-primary" type="button">فحص محلي</button>
+      </div>
+      <div class="quick-chips">
+        <button class="chip" data-q="أحمد منصور" type="button">أحمد منصور (تشابه 92%)</button>
+        <button class="chip" data-q="سارة الخطيب" type="button">سارة الخطيب (صرف سابق)</button>
+        <button class="chip" data-q="محمود حسن" type="button">محمود حسن (مؤهل)</button>
+      </div>
+    </section>
+
+    <section id="resultCard" class="card hidden">
+      <div class="row-between">
+        <h2>2. نتيجة الفحص المحلي (Target)</h2>
+        <span id="riskTag" class="badge"></span>
+      </div>
+      <p id="resultText" class="result-text"></p>
+      <div class="actions">
+        <button id="confirmBtn" class="btn btn-primary" type="button">تأكيد صرف حصة (1 عبوة)</button>
+        <button id="stopBtn" class="btn btn-danger" type="button">إيقاف والعودة للبحث</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row-between">
+        <h2>3. سجل المزامنة والشفافية</h2>
+        <button id="syncBtn" class="btn btn-secondary" type="button">مزامنة الآن</button>
+      </div>
+      <ul id="logList" class="log-list"></ul>
+      <div class="pricing-box">
+        <strong>الباقات المعلنة:</strong> مجاني لأقل من 150 عائلة | 25$/شهرياً حتى 1,500 مستفيد (بيانات تجريبية محلية).
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
